@@ -155,7 +155,9 @@ case "$obs-$arch" in
 		if test $arch = 'arm64'; then
 			(cd $deps && patch -p1 < $d0/../patches/macos-obs28-arm64-compile-options.patch)
 		fi
-		sed -i .agl 's;-framework AGL\>;;' $(grep -l -r framework.AGL "$deps")
+		if test $flg_qt -gt 0; then
+			sed -i .agl 's;-framework AGL\>;;' $(grep -l -r framework.AGL "$deps")
+		fi
 		MACOSX_DEPLOYMENT_TARGET=11.0
 		OBS_QT_VERSION_MAJOR=6
 		PLUGIN_CMAKE_OPTIONS="$PLUGIN_CMAKE_OPTIONS
