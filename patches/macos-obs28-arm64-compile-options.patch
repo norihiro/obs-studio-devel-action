@@ -1,0 +1,10 @@
+--- a/Frameworks/libobs.framework/Versions/A/Resources/cmake/libobsTargets.cmake	2022-08-24 21:00:02.000000000 +0900
++++ b/Frameworks/libobs.framework/Versions/A/Resources/cmake/libobsTargets.cmake	2026-12-05 13:08:43.848840720 +0900
+@@ -62,7 +62,6 @@
+ 
+ set_target_properties(OBS::libobs PROPERTIES
+   INTERFACE_COMPILE_DEFINITIONS "HAVE_OBSCONFIG_H"
+-  INTERFACE_COMPILE_OPTIONS "-mmmx;-msse;-msse2"
+   INTERFACE_INCLUDE_DIRECTORIES "${_IMPORT_PREFIX}/Frameworks/libobs.framework/Headers"
+   INTERFACE_LINK_LIBRARIES "Threads::Threads"
+ )
