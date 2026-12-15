@@ -41,7 +41,7 @@ case "$obs-$arch" in
 		curl -o obs-studio-devel.zip --location \
 			'https://github.com/norihiro/obs-plugintemplate/releases/download/27.2.4-nk0-windows/obs-plugintemplate-20221102-ac3d3c9e3-windows-x64.zip'
 		sha1sum -c <<<'ea111232d59d7904725c80869510dc35106a38dd obs-studio-devel.zip'
-		unzip obs-studio-devel.zip
+		7z x obs-studio-devel.zip -y
 		OBS_QT_VERSION_MAJOR=5
 		PLUGIN_CMAKE_OPTIONS="$PLUGIN_CMAKE_OPTIONS
 		-G \"Visual Studio 17 2022\"
@@ -56,7 +56,7 @@ case "$obs-$arch" in
 		curl -o obs-studio-devel.zip --location \
 			'https://github.com/norihiro/obs-plugintemplate/releases/download/28.0-devel-windows-20220803/obs-plugintemplate-obs-28-04fefe7d6-windows-x64.zip'
 		sha1sum -c <<<'4c262a069443f7bdc7e4c64321c028a45340059d obs-studio-devel.zip'
-		unzip obs-studio-devel.zip
+		7z x obs-studio-devel.zip -y
 		OBS_QT_VERSION_MAJOR=6
 		PLUGIN_CMAKE_OPTIONS="$PLUGIN_CMAKE_OPTIONS
 		-G \"Visual Studio 17 2022\"
